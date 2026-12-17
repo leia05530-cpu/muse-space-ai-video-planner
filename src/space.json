@@ -1,0 +1,8 @@
+{
+  "description": "通用AI视频前期策划空间：提示词灵感库、分镜策划、生图参数、虚拟剧组、模板菜单、异步任务队列。",
+  "entry": "client/dist/index.html",
+  "name": "AI 视频策划台",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "ai-video-planner"
+}

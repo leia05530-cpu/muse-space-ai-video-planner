@@ -1,0 +1,25 @@
+{
+  "spec": "1",
+  "name": "AI 视频策划台",
+  "version": "1.0.0",
+  "category": "视频",
+  "tags": [
+    "AI视频",
+    "提示词",
+    "分镜",
+    "生图参数"
+  ],
+  "summary": "提示词库与分镜策划，先审后生成不耗额度",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "bilibili": "",
+      "douyin": "",
+      "xiaohongshu": "",
+      "x": ""
+    }
+  }
+}
